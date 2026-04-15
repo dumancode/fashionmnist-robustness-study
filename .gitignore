@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+data/
+model_checkpoints/
+tb_logs/
+*.ckpt
+.ipynb_checkpoints/
